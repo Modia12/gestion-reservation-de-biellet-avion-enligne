@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/toncompte/gestion-reservation-de-biellet-avion-enligne.git'
+                git branch: 'main', url: 'https://github.com/Modia12/gestion-reservation-de-biellet-avion-enligne.git'
             }
         }
 
